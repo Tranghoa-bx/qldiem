@@ -1,0 +1,6 @@
+{
+  "name": "EduGrade THCS",
+  "description": "Ứng dụng chuyên biệt cho giáo viên THCS giúp số hóa việc quản lý điểm số, theo dõi tiến độ và phân tích năng lực học sinh bằng AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
